@@ -1,0 +1,21 @@
+Order Date,Region,Category,Sales,Profit
+01-01-2021,East,Furniture,200,50
+16-01-2021,West,Technology,450,120
+31-01-2021,Central,Office Supplies,120,30
+15-02-2021,South,Technology,300,80
+02-03-2021,East,Furniture,500,150
+17-03-2021,West,Furniture,250,60
+01-04-2021,Central,Technology,600,200
+16-04-2021,South,Office Supplies,150,40
+01-05-2021,East,Technology,700,250
+16-05-2021,West,Furniture,350,90
+31-05-2021,Central,Furniture,400,110
+15-06-2021,South,Technology,220,55
+30-06-2021,East,Office Supplies,800,300
+15-07-2021,West,Technology,330,100
+30-07-2021,Central,Furniture,275,70
+14-08-2021,South,Furniture,620,220
+29-08-2021,East,Technology,480,160
+13-09-2021,West,Office Supplies,310,85
+28-09-2021,Central,Technology,560,190
+13-10-2021,South,Furniture,390,95
